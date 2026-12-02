@@ -14,6 +14,3 @@ void ft_print_number_len(int number) {
 
     printf("%d\n", compteur);
 }
-int main(void){
-    ft_print_number_len(-12);
-}

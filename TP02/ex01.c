@@ -12,7 +12,3 @@ void ft_print_more(int number)
         ft_print();
     }
 }
-int main(void){
-    ft_print_more(10);
-    return 0;
-}
