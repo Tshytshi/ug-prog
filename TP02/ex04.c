@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-void ft_print_number_len(int number){
+void ft_print_number_len(int number) {
 
     int compteur = 0;
 
@@ -13,4 +13,7 @@ void ft_print_number_len(int number){
     }
 
     printf("%d\n", compteur);
+}
+int main(void){
+    ft_print_number_len(-12);
 }

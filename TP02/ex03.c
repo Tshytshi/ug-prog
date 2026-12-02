@@ -1,3 +1,4 @@
+#include <stdio.h>
 
 int ft_cumulative(int number)
 {
@@ -10,3 +11,6 @@ int ft_cumulative(int number)
 
     return(somme);
 }
+ int main(void){
+    printf("%d\n", ft_cumulative(65535));
+ }
