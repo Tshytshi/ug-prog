@@ -1,25 +1,64 @@
 #include <stdio.h>
 
-static void print_line(const char *label, int start, int end, int odd)
+void ft_print_even_odd_asc(int start, int end)
 {
-    int found = 0;
+    if (start != end || start % 2 == 0)
+        printf("Even : ");
 
-    for (long long i = start; i <= end; i++)
+    for (int i = start; i <= end; i++)
     {
-        if ((i % 2 != 0) == odd)
-        {
-            if (!found)
-                printf("%s : ", label);
-            printf("%d", (int)i);
-            found = 1;
-        }
+        if (i % 2 == 0)
+            printf("%d", i);
     }
-    if (found)
+    if (start != end || start % 2 == 0)
+        printf("\n");
+
+    if (start != end || start % 2 != 1)
+        printf("Odd : ");
+
+    for (int i = start; i <= end; i++)
+    {
+        if (i % 2 != 0)
+            printf("%d", i);
+    }
+    if (start != end || start % 2 != 0)
+        printf("\n");
+}
+
+void ft_print_even_odd_outro(int start, int end)
+{
+    if (start != end || start % 2 == 0)
+        printf("Even : ");
+        
+    for (int i = start; i >= end; i--)
+    {
+        if (i % 2 == 0)
+            printf("%d", i);
+    }
+    if (start != end || start % 2 == 0)
+        printf("\n");
+
+    if (start != end || start % 2 != 0)
+        printf("Odd : ");
+
+    for (int i = start; i >= end; i--)
+    {
+        if (i % 2 != 0)
+            printf("%d", i);
+    }
+    if (start != end || start % 2 != 0)
         printf("\n");
 }
 
 void ft_print_even_odd(int start, int end)
 {
-    print_line("Even", start, end, 0);
-    print_line("Odd", start, end, 1);
+    if (start < end)
+        ft_print_even_odd_asc(start, end);
+    else
+        ft_print_even_odd_outro(start, end);
+}
+
+int main(void)
+{
+    ft_print_even_odd(-5, -5);
 }
