@@ -15,13 +15,7 @@ void ft_triangle(int number)
 		}
 		if (i != number)
 			write(1, "\n", 1);
-			
+
 		i++;
 	}
-}
-
-int main(void)
-{
-	ft_triangle(5);
-	return 0;
 }

@@ -1,23 +1,23 @@
-#include <stdio.h>
 
-void	ft_print_even_numbers_in_range(int start, int end)
+void ft_print_even_numbers_in_range(int start, int end)
 {
-	int	i = 2;
+	int i = 2;
+	long long begin = start;
+	long long finish = end;
 
-	if (start > end)
+	if (begin > finish)
 		i = -2;
-	if (start == end && start % 2 != 0)
-		return ;
-	if (start % 2 != 0)
-		start += i / 2;
-	if (end % 2 != 0)
-		end -= i / 2;
-	printf("%d", start);
+	if (begin == finish && begin % 2 != 0)
+		return;
+	if (begin % 2 != 0)
+		begin += i / 2;
+	if (finish % 2 != 0)
+		finish -= i / 2;
+	printf("%lld", begin);
 
-	while (start != end)
+	while (begin != finish)
 	{
-		start += i;
-		printf(" %d", start);
+		begin += i;
+		printf(" %lld", begin);
 	}
-	printf("\n");
 }
