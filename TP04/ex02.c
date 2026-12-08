@@ -28,8 +28,3 @@ void ft_square_three(int x, int y)
             ft_square_line('B', ' ', 'B', x);
     }
 }
-int main(void)
-{
-    ft_square_three(1, 1);
-    return 0;
-}
