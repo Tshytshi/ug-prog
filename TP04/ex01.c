@@ -30,3 +30,8 @@ void ft_square_two(int x, int y)
             ft_square_line('*', ' ', '*', x);
     }
 }
+int main(void)
+{
+    ft_square_two(4, 4);
+    return 0;
+}

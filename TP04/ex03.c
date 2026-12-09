@@ -30,3 +30,8 @@ void ft_square_four(int x, int y)
             ft_square_line('B', ' ', 'B', x);
     }
 }
+int main(void)
+{
+    ft_square_four(4, 4);
+    return 0;
+}

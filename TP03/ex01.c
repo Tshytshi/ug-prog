@@ -1,3 +1,4 @@
+#include <stdio.h>
 
 void ft_print_even_numbers_in_range(int start, int end)
 {
@@ -20,4 +21,12 @@ void ft_print_even_numbers_in_range(int start, int end)
 		begin += i;
 		printf(" %lld", begin);
 	}
+}
+int main(void)
+{
+	ft_print_even_numbers_in_range(2, 8);
+	ft_print_even_numbers_in_range(8, 2);
+	ft_print_even_numbers_in_range(-5, 5);
+	ft_print_even_numbers_in_range(3, 3);
+	return 0;
 }

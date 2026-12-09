@@ -28,3 +28,10 @@ void ft_square_one(int x, int y)
             ft_square_line('|', ' ', '|', x);
     }
 }
+
+int main(void)
+{
+    ft_square_one(4, 4);
+
+    return 0;
+}

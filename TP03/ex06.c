@@ -1,4 +1,4 @@
-
+#include <stdio.h>
 int ft_is_prime(int number)
 {
     if (number <= 1)
@@ -26,4 +26,11 @@ int ft_find_next_prime(int number)
             return i;
         i++;
     }
+}
+int main(void)
+{
+    printf("%d\n", ft_find_next_prime(-10));
+    printf("%d\n", ft_find_next_prime(2));
+    printf("%d\n", ft_find_next_prime(8));
+    printf("%d\n", ft_find_next_prime(1000));
 }
