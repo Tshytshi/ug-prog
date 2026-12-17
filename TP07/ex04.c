@@ -22,7 +22,6 @@ char *ft_substr(char *str, int start, int length)
 	str[i] = '\0';
 	return (str);
 }
-
 // int main(void)
 // {
 // 	char phrase[] = "J aime les poney";

@@ -1,3 +1,4 @@
+// #include <stdio.h>
 
 int ft_strstr(char *src, char *search)
 {
@@ -16,3 +17,9 @@ int ft_strstr(char *src, char *search)
 	}
 	return (!search[0]);
 }
+// int main(void)
+// {
+// 	printf("%d", ft_strstr("Bonjour","jour"));
+	
+// 	return 0;
+// }
