@@ -1,36 +1,42 @@
-// #include <stdio.h>
-
-// void ft_print_int_tab(int tab[], int size)
+// static void	sift_down(int tab[], int root, int size)
 // {
-//     if (size <= 0)
-//         return;
+// 	int	child;
+// 	int	tmp;
 
-//     for (int i = 0; i < size; i++)
-//         printf("%d", tab[i]);
-//     printf("\n");
+// 	while (2 * root + 1 < size)
+// 	{
+// 		child = 2 * root + 1;
+// 		if (child + 1 < size && tab[child] < tab[child + 1])
+// 			child++;
+    // 		if (tab[root] >= tab[child])
+// 			return ;
+// 		tmp = tab[root];
+// 		tab[root] = tab[child];
+// 		tab[child] = tmp;
+// 		root = child;
+// 	}
 // }
 
-void ft_array_sort_asc(int tab[], int size)
+void ft_super_array_sort(int tab[], int size)
 {
-    if (size <= 0)
-        return;
+	int	i;
+	int	tmp;
 
-    for (int i = 0; i < size; i++)
-    {
-        int elem = tab[i];
-        while (i > 0 && tab[i - 1] > elem)
-        {
-            tab[i] = tab[i - 1];
-            i--;
-        }
-        tab[i] = elem;
-    }
+	if (size < 2)
+		return ;
+	i = size / 2 - 1;
+	while (i >= 0)
+	{
+		sift_down(tab, i, size);
+		i--;
+	}
+	i = size - 1;
+	while (i > 0)
+	{
+		tmp = tab[0];
+		tab[0] = tab[i];
+		tab[i] = tmp;
+		sift_down(tab, 0, i);
+		i--;
+	}
 }
-// int main(void)
-// {
-//     int size = 10;
-//     int mytab[] = {1, 2, 3, 1, 6, 8, 9, 9, 2000, -4};
-//     ft_array_sort_asc(mytab, size);
-//     ft_print_int_tab(mytab, size);
-//     return 0;
-// }

@@ -1,4 +1,4 @@
-// #include <stdio.h>
+#include <stdio.h>
 
 int ft_super_cumulative(int number){
     long long somme = 0;
@@ -6,8 +6,8 @@ int ft_super_cumulative(int number){
     return somme;
 }
 
-// int main(void)
-// {
-//     printf("%d\n", ft_super_cumulative(88888));
-//     return 0;
-// }
+int main(void)
+{
+    printf("%d\n", ft_super_cumulative(66666));
+    return 0;
+}
