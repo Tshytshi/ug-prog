@@ -1,21 +1,21 @@
-// static void	sift_down(int tab[], int root, int size)
-// {
-// 	int	child;
-// 	int	tmp;
+static void	sift_down(int tab[], int root, int size)
+{
+	int	child;
+	int	tmp;
 
-// 	while (2 * root + 1 < size)
-// 	{
-// 		child = 2 * root + 1;
-// 		if (child + 1 < size && tab[child] < tab[child + 1])
-// 			child++;
-    // 		if (tab[root] >= tab[child])
-// 			return ;
-// 		tmp = tab[root];
-// 		tab[root] = tab[child];
-// 		tab[child] = tmp;
-// 		root = child;
-// 	}
-// }
+	while (2 * root + 1 < size)
+	{
+		child = 2 * root + 1;
+		if (child + 1 < size && tab[child] < tab[child + 1])
+			child++;
+    		if (tab[root] >= tab[child])
+			return ;
+		tmp = tab[root];
+		tab[root] = tab[child];
+		tab[child] = tmp;
+		root = child;
+	}
+}
 
 void ft_super_array_sort(int tab[], int size)
 {

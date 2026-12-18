@@ -1,4 +1,4 @@
-// #include <stdio.h>
+#include <stdio.h>
 
 int ft_super_sqrt(int number)
 {
@@ -23,11 +23,11 @@ int ft_super_sqrt(int number)
     return (-1);
 }
 
-// int main(void)
-// {
-// 	printf("%d\n", ft_super_sqrt(16));
-// 	printf("%d\n", ft_super_sqrt(0));
-// 	printf("%d\n", ft_super_sqrt(26));
-// 	printf("%d\n", ft_super_sqrt(-4));
-// 	return 0;
-// }
+int main(void)
+{
+	printf("%d\n", ft_super_sqrt(16));
+	printf("%d\n", ft_super_sqrt(0));
+	printf("%d\n", ft_super_sqrt(26));
+	printf("%d\n", ft_super_sqrt(-4));
+	return 0;
+}
