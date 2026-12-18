@@ -2,21 +2,28 @@
 
 int ft_strstr(char *src, char *search)
 {
-    int	i = 0, j = 0;
+    int	i;
+	int j;
 
 	if (!src || !search)
 		return (0);
+	if (search[0] == '\0')
+		return 1;
 
-	while (src[i])
+	i = 0;
+	while (src[i] != '\0')
 	{
-		while (search[j] && src[i + j] == search[j])
+		j = 0;
+		while (search[j] != '\0' && src[i + j] == search[j])
 			j++;
-		if (!search[j])
+		if (search[j] == '\0')
 			return (1);
 		i++;
 	}
-	return (!search[0]);
+
+	return 0;
 }
+
 // int main(void)
 // {
 // 	printf("%d", ft_strstr("Bonjour","jour"));

@@ -26,7 +26,6 @@ void ft_array_sort_asc(int tab[], int size)
         tab[i] = elem;
     }
 }
-
 // int main(void)
 // {
 //     int size = 10;
